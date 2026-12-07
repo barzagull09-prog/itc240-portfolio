@@ -33,6 +33,7 @@ A fantasy-inspired professional portfolio for two students. It presents our proj
 
 ## A problem I solved
 ### Barza Gull
+At first, the homepage didn’t have the antique look I wanted. I compared it with my reference screenshots and decided to use a book, a treasure chest, a scroll, a map, and a sealed letter. I used these illustrations as links to different sections of the portfolio and placed them on a parchment-style panel. That gave the homepage the look I was aiming for and made the illustrations part of how visitors navigate the site.
 
 ### Gedion Gebremedhin
 
