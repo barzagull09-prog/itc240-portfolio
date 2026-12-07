@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Fellowship of Code</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <strong>The Fellowship of Code</strong>
+        <nav>
+            <a href="#home">⌂ Home</a>
+            <a href="#about">▤ About</a>
+            <a href="#projects">◇ Projects</a>
+            <a href="#skills">⚔ Skills</a>
+            <a href="#experience">✧ Experience</a>
+            <a href="#contact">✉ Contact</a>
+        </nav>
+        <button id="mode" type="button">Dark mode</button>
+    </header>
+
+    <main>
+        <section id="home">
+            <div class="welcome">
+                <p class="eyebrow">✦ WELL MET, FAIR TRAVELER ✦</p>
+                <h1>The Fellowship of Code</h1>
+                <p>Barza Gull &amp; Gedion Gebremedhin</p>
+                <p>We’re two UMass Boston students learning how to turn ideas into interactive websites.</p>
+                <a class="button" href="#projects">Explore our quests →</a>
+
+                <div class="portraits">
+                    <div>
+                        <img src="images/barza.svg" alt="Barza's illustrated crest" width="72" height="72">
+                        <p>Barza</p>
+                    </div>
+                    <div>
+                        <img src="images/gedion.svg" alt="Gedion's illustrated crest" width="72" height="72">
+                        <p>Gedion</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="parchment">
+                <p class="eyebrow">✧ THE TRAVELER'S GUIDE ✧</p>
+                <h2>Choose thy path</h2>
+                <p>Open an artifact to discover our fellowship.</p>
+
+                <div class="artifacts">
+                    <a href="#about">
+                        <img src="images/about.svg" alt="Leather-bound book" width="180" height="130">
+                        <strong>Our story</strong>
+                        <span>About</span>
+                    </a>
+                    <a href="#projects">
+                        <img src="images/projects.svg" alt="Golden treasure chest" width="180" height="130">
+                        <strong>Quest log</strong>
+                        <span>Projects</span>
+                    </a>
+                    <a href="#skills">
+                        <img src="images/skills.svg" alt="Ancient rolled scroll" width="180" height="130">
+                        <strong>Our abilities</strong>
+                        <span>Skills</span>
+                    </a>
+                    <a href="#experience">
+                        <img src="images/experience.svg" alt="Antique folded map" width="180" height="130">
+                        <strong>Our journey</strong>
+                        <span>Experience</span>
+                    </a>
+                    <a href="#contact">
+                        <img src="images/contact.svg" alt="Wax-sealed letter" width="180" height="130">
+                        <strong>Send a raven</strong>
+                        <span>Contact</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about">
+            <h2>About — Our Fellowship</h2>
+            <p>
+                <strong>Barza Gull:</strong>
+                I study Information Technology and minor in Psychology at UMass Boston.
+                I'm looking for opportunities in UX research where I can use both fields
+                to understand how people use technology.
+            </p>
+            <p>
+                <strong>Gedion Gebremedhin:</strong>
+                [Add Gedion's short bio about what he studies or does for work and
+                what opportunities he is looking for.]
+            </p>
+        </section>
+
+        <section id="projects">
+            <h2>Projects — Quest Log</h2>
+            <div class="filters">
+                <button type="button" class="active" data-category="all">All</button>
+                <button type="button" data-category="Web">Web</button>
+                <button type="button" data-category="Backend">Backend</button>
+                <button type="button" data-category="Data">Data</button>
+            </div>
+            <div id="project-list"></div>
+        </section>
+
+        <section id="skills">
+            <h2>Skills — Our Abilities</h2>
+            <ul>
+                <li>HTML and CSS</li>
+                <li>JavaScript</li>
+                <li>SQL</li>
+                <li>Linux and Bash</li>
+                <li>Cloud networking</li>
+            </ul>
+        </section>
+
+        <section id="experience">
+            <h2>Education and Experience — Our Journey</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th scope="col">Where</th>
+                        <th scope="col">Role or degree</th>
+                        <th scope="col">Dates</th>
+                        <th scope="col">What you did</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>UMass Boston</td>
+                        <td>Barza — B.S. in Information Technology</td>
+                        <td>Expected Fall 2028</td>
+                        <td>Studied web development, relational databases, and networking.</td>
+                    </tr>
+                    <tr>
+                        <td>UMass Boston</td>
+                        <td>Barza — IT Service Desk Analyst</td>
+                        <td>2026</td>
+                        <td>Helped campus users troubleshoot technology issues.</td>
+                    </tr>
+                    <tr>
+                        <td>[Gedion's school]</td>
+                        <td>Gedion — [Degree or program]</td>
+                        <td>[Dates]</td>
+                        <td>[What he studied or worked on]</td>
+                    </tr>
+                    <tr>
+                        <td>[Gedion's workplace, organization, or course]</td>
+                        <td>Gedion — [Role or project title]</td>
+                        <td>[Dates]</td>
+                        <td>[What he did in that role or project]</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="contact">
+            <h2>Contact — Send a Raven</h2>
+            <p>Barza Gull: Barza.Gull001@umb.edu</p>
+            <p>Gedion Gebremedhin: [Gedion's professional email]</p>
+
+            <form id="contact-form" novalidate>
+                <label for="name">Name</label>
+                <input id="name" type="text" aria-describedby="name-error">
+                <p class="error" id="name-error"></p>
+
+                <label for="email">Email</label>
+                <input id="email" type="email" aria-describedby="email-error">
+                <p class="error" id="email-error"></p>
+
+                <label for="message">Message</label>
+                <textarea id="message" maxlength="200" aria-describedby="message-error counter"></textarea>
+                <p class="error" id="message-error"></p>
+                <p id="counter">0/200</p>
+
+                <button type="submit">Send</button>
+            </form>
+
+            <p id="thanks" aria-live="polite"></p>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            Barza Gull &amp; Gedion Gebremedhin &copy;
+            <span id="year"></span>
+        </p>
+        <a href="https://www.umb.edu/">UMass Boston</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
