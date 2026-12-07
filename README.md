@@ -7,7 +7,7 @@ Students: Barza Gull and Gedion Gebremedhin | UMB emails: [Barza.Gull001@umb.edu
 A fantasy-inspired professional portfolio for two students. It presents our projects, skills, education and experience to potential employers.
 
 ## Live site
-Not published
+(https://barzagull09-prog.github.io/itc240-portfolio/)
 
 ## Features
 - Dark mode (click): toggles the dark class and updates the button label.
