@@ -36,7 +36,8 @@ A fantasy-inspired professional portfolio for two students. It presents our proj
 At first, the homepage didn’t have the antique look I wanted. I compared it with my reference screenshots and decided to use a book, a treasure chest, a scroll, a map, and a sealed letter. I used these illustrations as links to different sections of the portfolio and placed them on a parchment-style panel. That gave the homepage the look I was aiming for and made the illustrations part of how visitors navigate the site.
 
 ### Gedion Gebremedhin
-I didn't like how the title "The Fellowship Of Code" looked. I decided to give it a different font
+I didn't like how the title "The Fellowship Of Code" looked. I decided to give it a different font by using one of Googles public fonts. I placed their code
+in the HTML and applied the font to to our Title.
 
 ## Who did what
 
