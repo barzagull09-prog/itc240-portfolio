@@ -1,7 +1,7 @@
 # The Fellowship of Code Portfolio
 
 ITC 240 Web Fluency, Fall 2026
-Students: Barza Gull and Gedion Gebremedhin | UMB emails: [Barza.Gull001@umb.edu]
+Students: Barza Gull and Gedion Gebremedhin | UMB emails: [Barza.Gull001@umb.edu] [G.Gebremedhin001@umb.edu]
 
 ## About this project
 A fantasy-inspired professional portfolio for two students. It presents our projects, skills, education and experience to potential employers.
@@ -29,14 +29,14 @@ A fantasy-inspired professional portfolio for two students. It presents our proj
 ### Barza Gull
 
 ### Gedion Gebremedhin
-
+-
 
 ## A problem I solved
 ### Barza Gull
 At first, the homepage didn’t have the antique look I wanted. I compared it with my reference screenshots and decided to use a book, a treasure chest, a scroll, a map, and a sealed letter. I used these illustrations as links to different sections of the portfolio and placed them on a parchment-style panel. That gave the homepage the look I was aiming for and made the illustrations part of how visitors navigate the site.
 
 ### Gedion Gebremedhin
-
+I didn't like how the title "The Fellowship Of Code" looked. I decided to give it a different font
 
 ## Who did what
 
