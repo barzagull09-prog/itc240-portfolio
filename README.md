@@ -29,7 +29,7 @@ A fantasy-inspired professional portfolio for two students. It presents our proj
 ### Barza Gull
 
 ### Gedion Gebremedhin
--
+
 
 ## A problem I solved
 ### Barza Gull
