@@ -38,7 +38,6 @@ At first, the homepage didn’t have the antique look I wanted. I compared it wi
 ### Gedion Gebremedhin
 I didn't like how the title "The Fellowship Of Code" looked. I decided to give it a different font by using one of Googles public fonts. I placed their code
 in the HTML and applied the font to to our Title.
-
 ## Who did what
 
 
